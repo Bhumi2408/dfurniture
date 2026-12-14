@@ -13,4 +13,12 @@ export default defineConfig({
   },
 
   base: "/",
+
+  // React Router v7: load its ESM build during dev SSR (the CJS build hides
+  // re-exported names like StaticRouter from Vite).
+  ssr: {
+    resolve: {
+      externalConditions: ["module-sync"],
+    },
+  },
 });

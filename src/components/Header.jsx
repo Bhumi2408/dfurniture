@@ -18,8 +18,8 @@ const productLinks = [
   { label: "Bathroom", to: "/bathroom" },
   { label: "Wardrobe", to: "/wardrobe" },
   {
-    label: "Study Room Interior Designer",
-    to: "/study-room-interior-designer",
+    label: "Study Room Interior Designer In Delhi",
+    to: "/study-room-interior-designer-in-delhi",
   },
   {
     label: "Kids Bedroom Designer Company",

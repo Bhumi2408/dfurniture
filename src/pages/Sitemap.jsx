@@ -87,10 +87,6 @@ const sections = [
         path: "/bathroom",
       },
       {
-        name: "Study Room Interior Designer",
-        path: "/study-room-interior-designer",
-      },
-      {
         name: "Study Room Interior Designer In Delhi",
         path: "/study-room-interior-designer-in-delhi",
       },

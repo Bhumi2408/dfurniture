@@ -8,7 +8,6 @@ import MasterBedroom from "./pages/MasterBedroom";
 import LivingRoom from "./pages/LivingRoom";
 import Bathroom from "./pages/Bathroom";
 import Wardrobe from "./pages/Wardrobe";
-import StudyRoom from "./pages/StudyRoom";
 import KidsBedroom from "./pages/KidsBedroom";
 import ModularTvUnit from "./pages/ModularTvUnit";
 import PoojaRoom from "./pages/PoojaRoom";
@@ -71,7 +70,6 @@ const App = () => {
           path="/top-custom-wardrobe-designer-in-gurgaon"
           element={<TopCustomWardrobeDesignerInGurgaon />}
         />
-        <Route path="/study-room-interior-designer" element={<StudyRoom />} />
         <Route
           path="/study-room-interior-designer-in-delhi"
           element={<StudyRoomInteriorDesignerInDelhi />}

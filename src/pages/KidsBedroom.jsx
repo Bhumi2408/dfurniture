@@ -36,7 +36,6 @@ const KidsBedroom = () => {
             { to: "/living-room", label: "Living Room" },
             { to: "/bathroom", label: "Bathroom" },
             { to: "/wardrobe", label: "Wardrobe" },
-            { to: "/study-room-interior-designer", label: "Study Room" },
             { to: "/kids-bedroom-designer-company", label: "Kid's" },
             { to: "/modular-tv-unit", label: "TV Unit" },
             { to: "/pooja-room", label: "Pooja Room" },
